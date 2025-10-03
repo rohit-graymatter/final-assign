@@ -9,34 +9,27 @@ let users = [
   },
   {
     id: "2",
-    name: "Jane Smith",
-    role: "Backend Developer",
-    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face",
-    skills: ["Node.js", "Python", "SQL"]
-  },
-  {
-    id: "3",
     name: "Mike Johnson",
     role: "Full Stack Developer",
     avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
     skills: ["React", "Node.js", "TypeScript", "MongoDB"]
   },
   {
-    id: "4",
+    id: "3",
     name: "Sarah Wilson",
     role: "UI/UX Designer",
     avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
     skills: ["Figma", "Adobe XD", "Sketch", "Prototyping"]
   },
   {
-    id: "5",
+    id: "4",
     name: "David Brown",
     role: "DevOps Engineer",
     avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face",
     skills: ["Docker", "Kubernetes", "AWS", "CI/CD"]
   },
   {
-    id: "6",
+    id: "5",
     name: "Emily Davis",
     role: "Data Scientist",
     avatar: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face",
